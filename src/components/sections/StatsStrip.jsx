@@ -1,0 +1,2 @@
+const stats=[['25+','Years of Excellence'],['10,000+','Students'],['30+','Programs'],['95%','Graduate Success']]
+export default function StatsStrip(){return <section className='bg-surface py-10'><div className='mx-auto grid max-w-7xl grid-cols-2 gap-4 px-4 sm:px-6 lg:grid-cols-4 lg:px-8'>{stats.map(s=><div key={s[1]} className='rounded-3xl bg-white p-6 text-center shadow'><strong className='text-3xl text-secondary'>{s[0]}</strong><p className='font-bold'>{s[1]}</p></div>)}</div></section>}

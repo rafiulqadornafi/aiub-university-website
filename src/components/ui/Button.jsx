@@ -1,0 +1,2 @@
+import {Link} from 'react-router-dom'
+export default function Button({to,children,variant='primary',onClick,type}){const cls=variant==='gold'?'bg-accent text-primary':'bg-secondary text-white';const c=`inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 font-bold shadow hover:opacity-90 ${cls}`;return to?<Link className={c} to={to}>{children}</Link>:<button type={type||'button'} onClick={onClick} className={c}>{children}</button>}

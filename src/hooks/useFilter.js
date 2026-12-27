@@ -1,0 +1,2 @@
+import {useMemo,useState} from 'react'
+export default function useFilter(items,fields){const[query,setQuery]=useState('');const[category,setCategory]=useState('All');const filtered=useMemo(()=>items.filter(i=>(category==='All'||fields.category(i)===category||fields.level?.(i)===category)&&fields.text(i).toLowerCase().includes(query.toLowerCase())),[items,query,category]);return{query,setQuery,category,setCategory,filtered}}

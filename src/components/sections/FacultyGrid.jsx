@@ -1,0 +1,3 @@
+import Card from '../ui/Card'
+import Badge from '../ui/Badge'
+export default function FacultyGrid({items}){return <div className='grid gap-6 sm:grid-cols-2 lg:grid-cols-3'>{items.map(f=><Card key={f.id}><img loading='lazy' width='600' height='600' src={`/images/faculty-${f.id}.jpg`} alt={`Portrait of ${f.name} (AI-generated sample)`} className='aspect-square w-full rounded-2xl object-cover object-top'/><h3 className='mt-4 text-xl'>{f.name}</h3><p className='font-bold text-secondary'>{f.role}</p><p>{f.dept}</p><p className='mt-3'><Badge>Sample Data · AI Photo</Badge></p><p className='mt-3'>Research: {f.research}</p></Card>)}</div>}

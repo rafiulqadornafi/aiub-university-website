@@ -1,0 +1,2 @@
+import Badge from '../ui/Badge'
+export default function NoticeList({items}){return <div className='space-y-4'>{items.map((n,i)=><article key={n.id} className='rounded-3xl bg-white p-6 shadow ring-1 ring-slate-200'><div className='flex flex-wrap items-center gap-3'><Badge>{n.category}</Badge>{i<3&&<Badge>New</Badge>}<time className='font-bold text-secondary'>{n.date}</time></div><h3 className='mt-3 text-xl'>{n.title}</h3><p className='mt-2'>{n.detail}</p></article>)}</div>}

@@ -1,0 +1,6 @@
+import PageLayout from '../components/layout/PageLayout'
+import SectionHeading from '../components/ui/SectionHeading'
+import ContactForm from '../components/sections/ContactForm'
+import {site} from '../data/site'
+import {Clock,Mail,MapPin,Phone} from 'lucide-react'
+export default function Contact(){return <PageLayout title='Contact' description='Contact AIUB student project: address, phone, email, office hours, map and demo form.'><section className='mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24'><h1 className='text-center text-4xl lg:text-5xl'>Contact Us</h1><SectionHeading eyebrow='Get in Touch' title='We Are Here to Help'/><div className='grid gap-8 lg:grid-cols-2'><div className='space-y-5'><div className='rounded-3xl bg-surface p-6'><p className='flex gap-3'><MapPin className='text-secondary'/>{site.address}</p><p className='mt-3 flex gap-3'><Phone className='text-secondary'/>{site.phone}</p><p className='mt-3 flex gap-3'><Mail className='text-secondary'/>{site.email}</p><p className='mt-3 flex gap-3'><Clock className='text-secondary'/>{site.hours}</p></div><iframe title='AIUB location map' loading='lazy' className='h-80 w-full rounded-3xl border-0 shadow' src='https://www.google.com/maps?q=American%20International%20University-Bangladesh%20Kuratoli%20Dhaka&output=embed'/></div><ContactForm/></div></section></PageLayout>}

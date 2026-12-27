@@ -1,0 +1,3 @@
+import Card from '../ui/Card'
+import Badge from '../ui/Badge'
+export default function ProgramGrid({items}){if(!items.length)return <p className='rounded-2xl bg-amber-50 p-6 text-center font-bold'>No programs found. Try another search or filter.</p>;return <div className='grid gap-6 md:grid-cols-2 lg:grid-cols-3'>{items.map(p=><Card key={p.id}><img loading='lazy' width='900' height='600' src={`/images/program-${p.id}.jpg`} alt={p.title} className='mb-4 aspect-[3/2] w-full rounded-2xl object-cover'/><Badge>{p.level}</Badge><h3 className='mt-4 text-xl'>{p.title}</h3><p className='mt-2 font-bold text-secondary'>{p.faculty}</p><p className='mt-3'>{p.summary}</p><p className='mt-4 text-sm font-bold'>Duration: {p.duration} · Credits: {p.credits}</p></Card>)}</div>}

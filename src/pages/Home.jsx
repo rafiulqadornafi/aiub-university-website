@@ -1,0 +1,10 @@
+import PageLayout from '../components/layout/PageLayout'
+import Hero from '../components/sections/Hero'
+import StatsStrip from '../components/sections/StatsStrip'
+import ProgramGrid from '../components/sections/ProgramGrid'
+import CampusGallery from '../components/sections/CampusGallery'
+import NoticeList from '../components/sections/NoticeList'
+import SectionHeading from '../components/ui/SectionHeading'
+import {programs} from '../data/programs'
+import {notices} from '../data/notices'
+export default function Home(){return <PageLayout title='Home' description='AIUB student project: programs, admissions, faculty, campus and notices.'><Hero/><StatsStrip/><section className='mx-auto grid max-w-7xl items-center gap-10 px-4 py-16 sm:px-6 lg:grid-cols-2 lg:px-8'><img loading='lazy' width='1200' height='675' src='/images/students.jpg' alt='AIUB students on campus (AI-generated)' className='aspect-video w-full rounded-3xl object-cover shadow-xl'/><div><SectionHeading eyebrow='Welcome to AIUB' title='A Campus Built for Leaders' text='American International University-Bangladesh combines academic excellence, industry-linked learning, research and a rich student life at its Kuratoli campus in Dhaka.'/></div></section><section className='mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24'><SectionHeading eyebrow='Academics' title='Featured Programs' text='Industry-focused undergraduate and graduate programs.'/><ProgramGrid items={programs.slice(0,3)}/></section><section className='bg-surface py-16 lg:py-24'><div className='mx-auto max-w-7xl px-4 sm:px-6 lg:px-8'><SectionHeading eyebrow='Campus Life' title='Life at AIUB'/><CampusGallery/></div></section><section className='mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8'><SectionHeading eyebrow='Latest Updates' title='Recent Notices'/><NoticeList items={notices.slice(0,3)}/></section></PageLayout>}

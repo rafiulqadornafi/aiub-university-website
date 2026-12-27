@@ -1,0 +1,4 @@
+import {lazy,Suspense} from 'react'
+import {Routes,Route} from 'react-router-dom'
+const Home=lazy(()=>import('./pages/Home'));const Academics=lazy(()=>import('./pages/Academics'));const Admissions=lazy(()=>import('./pages/Admissions'));const Faculty=lazy(()=>import('./pages/Faculty'));const Notices=lazy(()=>import('./pages/Notices'));const Contact=lazy(()=>import('./pages/Contact'));const NotFound=lazy(()=>import('./pages/NotFound'))
+export default function App(){return <Suspense fallback={<p className='p-10 text-center font-bold'>Loading...</p>}><Routes><Route path='/' element={<Home/>}/><Route path='/academics' element={<Academics/>}/><Route path='/admissions' element={<Admissions/>}/><Route path='/faculty' element={<Faculty/>}/><Route path='/notices' element={<Notices/>}/><Route path='/contact' element={<Contact/>}/><Route path='*' element={<NotFound/>}/></Routes></Suspense>}
